@@ -1,0 +1,435 @@
+{
+  "fonte": "https://github.com/openutau/OpenUtau/wiki/Phonemizers",
+  "consultado_em": "2026-10-25",
+  "versao_da_fonte": "página da wiki editada em 2 de abril de 2026",
+  "aviso": "As estruturas são a minha leitura da wiki e precisam de revisão. Itens com verificado=false foram só listados.",
+  "phonemizers": [
+    {
+      "id": "default",
+      "nome": "DEFAULT",
+      "idioma_banco": "qualquer",
+      "idioma_letra": "qualquer",
+      "estruturas": [
+        "livre"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Sem fonemização: o usuário digita os aliases do oto.ini direto nas notas."
+    },
+    {
+      "id": "en-arpa",
+      "nome": "EN ARPA",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "diphonic"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Usa o sistema ARPAsing; aceita palavras em inglês, dica fonética ou só fonética."
+    },
+    {
+      "id": "en-arpa-plus",
+      "nome": "EN ARPA+",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "CVVC",
+        "diphonic"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita vários formatos de alias, como cv, c v, ccv, v v, v c e c c."
+    },
+    {
+      "id": "en-cv",
+      "nome": "EN C+V",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita formatos de alias como v, c, cc e v c, com ou sem espaço."
+    },
+    {
+      "id": "fil-vcv-cvvc",
+      "nome": "FIL VCV & CVVC",
+      "idioma_banco": "fil",
+      "idioma_letra": "fil",
+      "estruturas": [
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Divide as notas em fonemas conforme o arquivo yaml; aceita vários formatos de alias."
+    },
+    {
+      "id": "zh-cvv",
+      "nome": "ZH CVV",
+      "idioma_banco": "zh",
+      "idioma_letra": "zh",
+      "estruturas": [
+        "CVV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Letra em pinyin; o phonemizer insere as terminações das sílabas que precisam."
+    },
+    {
+      "id": "ja-presamp",
+      "nome": "JA Presamp",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita bancos CV, VCV e CVVC: tenta VCV, depois CVVC, depois CV. Usa o presamp.ini se existir."
+    },
+    {
+      "id": "ja-cvvc",
+      "nome": "JA CVVC",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Letra em hiragana; insere os VC e converte vogais em VV."
+    },
+    {
+      "id": "ja-vcv",
+      "nome": "JA VCV",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "VCV",
+        "CV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Letra em hiragana; converte CV em VCV e cai para CV se o VCV não existir."
+    },
+    {
+      "id": "ko-cvc",
+      "nome": "KO CVC",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Insere VCs entre os CVs; aceita romaji e hangul."
+    },
+    {
+      "id": "ko-cvvc",
+      "nome": "KO CVVC",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Letra em hangul; insere VC entre CV e CV."
+    },
+    {
+      "id": "ko-cvvc-padrao",
+      "nome": "KO CVVC (standard pronunciation)",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Segue a pronúncia padrão do hangul, com as regras de assimilação e ligação."
+    },
+    {
+      "id": "ko-vcv",
+      "nome": "KO VCV",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "VCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita hangul ou dica fonética no estilo ARPAsing."
+    },
+    {
+      "id": "ko-cv",
+      "nome": "KO CV",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Para bancos coreanos CV; usa o arquivo Ko-CV.ini para lidar com variações do banco."
+    },
+    {
+      "id": "ko-cbnn",
+      "nome": "KO CBNN",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CBNN"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Phonemizer para o banco coreano CBNN (combinação)."
+    },
+    {
+      "id": "pt-br-cvc",
+      "nome": "PT-BR CVC",
+      "idioma_banco": "pt-br",
+      "idioma_letra": "pt-br",
+      "estruturas": [
+        "CVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Feito com a notação BRAPA; usa um dicionário G2P embutido e aceita VV e _V como extra."
+    },
+    {
+      "id": "en-to-ja",
+      "nome": "EN to JA",
+      "idioma_banco": "ja",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Faz bancos japoneses cantarem em inglês; adapta-se a CV, VCV e CVVC e prioriza CVVC quando há VCV e CVVC."
+    },
+    {
+      "id": "fr-cvvc",
+      "nome": "FR CVVC",
+      "idioma_banco": "fr",
+      "idioma_letra": "fr",
+      "estruturas": [
+        "CVVC",
+        "VCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita CVVC básico, CVVC+ e VCV-VC; precisa do dicionário cmudict-fr.txt."
+    },
+    {
+      "id": "es-syl",
+      "nome": "ES SYL",
+      "idioma_banco": "es",
+      "idioma_letra": "es",
+      "estruturas": [
+        "CVVC",
+        "VCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Baseado na lista CVVC de Teren000; aceita outros métodos, inclusive VCV com ressalvas."
+    },
+    {
+      "id": "es-vccv",
+      "nome": "ES VCCV",
+      "idioma_banco": "es",
+      "idioma_letra": "es",
+      "estruturas": [
+        "VCCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Baseado no método VCCV de nJokis."
+    },
+    {
+      "id": "es-makku",
+      "nome": "ES MAKKU",
+      "idioma_banco": "it",
+      "idioma_letra": "es",
+      "estruturas": [
+        "Makkusan"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Para bancos italianos com a reclist de Makkusan que tenham sons extras para o espanhol."
+    },
+    {
+      "id": "en-vccv",
+      "nome": "EN VCCV",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "VCCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Solução temporária para o método VCCV de Cz; ainda não é plug and play."
+    },
+    {
+      "id": "es-to-ja",
+      "nome": "ES to JA",
+      "idioma_banco": "ja",
+      "idioma_letra": "es",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Faz bancos japoneses cantarem em espanhol, usando CV, VCV ou CVVC conforme o banco."
+    },
+    {
+      "id": "vi-cvvc",
+      "nome": "Vietnamese CVVC",
+      "idioma_banco": "vi",
+      "idioma_letra": "vi",
+      "estruturas": [
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Suporta as marcações do vietnamita."
+    },
+    {
+      "id": "vi-vcv",
+      "nome": "Vietnamese VCV",
+      "idioma_banco": "vi",
+      "idioma_letra": "vi",
+      "estruturas": [
+        "VCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Suporta as marcações do vietnamita."
+    },
+    {
+      "id": "en-xsampa",
+      "nome": "EN X-SAMPA",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Para bancos de inglês codificados em X-SAMPA (listas Delta, Salem CVVC, GrayGlish); aceita CV com espaço e VCV."
+    },
+    {
+      "id": "it-syl",
+      "nome": "IT SYL",
+      "idioma_banco": "it",
+      "idioma_letra": "it",
+      "estruturas": [
+        "Makkusan"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Por enquanto só suporta o método de Makkusan."
+    },
+    {
+      "id": "de-diphone",
+      "nome": "German Diphone",
+      "idioma_banco": "de",
+      "idioma_letra": "de",
+      "estruturas": [
+        "diphonic"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Funciona de modo parecido com o ARPAsing e usa o G2P alemão embutido."
+    },
+    {
+      "id": "de-vccv",
+      "nome": "German VCCV",
+      "idioma_banco": "de",
+      "idioma_letra": "de",
+      "estruturas": [
+        "VCCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Baseado no sistema do Felix German VCCV, essencialmente X-SAMPA."
+    },
+    {
+      "id": "ko-to-ja",
+      "nome": "Korean-to-Japanese",
+      "idioma_banco": "ja",
+      "idioma_letra": "ko",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Faz bancos japoneses cantarem coreano; melhor resultado com CVVC ou VCV+CVVC."
+    },
+    {
+      "id": "cyrillic-japanese",
+      "nome": "Cyrillic Japanese Phonemizer",
+      "idioma_banco": "ja",
+      "idioma_letra": "desconhecido",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Aparece na wiki só como phonemizer distribuído à parte (arquivo .dll na pasta Plugins); detalhes não conferidos."
+    },
+    {
+      "id": "ko-cvvc-plus",
+      "nome": "Korean CVVC+ Phonemizer",
+      "idioma_banco": "ko",
+      "idioma_letra": "ko",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Aparece na wiki só como phonemizer distribuído à parte (arquivo .dll na pasta Plugins); detalhes não conferidos."
+    },
+    {
+      "id": "sho",
+      "nome": "SHO Phonemizer",
+      "idioma_banco": "desconhecido",
+      "idioma_letra": "desconhecido",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Aparece na wiki só como phonemizer distribuído à parte (arquivo .dll na pasta Plugins); detalhes não conferidos."
+    },
+    {
+      "id": "teto-english",
+      "nome": "Teto English Phonemizer",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Aparece na wiki só como phonemizer distribuído à parte (arquivo .dll na pasta Plugins); detalhes não conferidos."
+    },
+    {
+      "id": "arpa-plus-syllable",
+      "nome": "Syllable-based ARPAsing Phonemizer (ARPA+)",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Aparece na wiki só como phonemizer distribuído à parte (arquivo .dll na pasta Plugins); detalhes não conferidos."
+    }
+  ]
+}

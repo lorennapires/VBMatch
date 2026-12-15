@@ -1,0 +1,4 @@
+# O extrator e as regras usam só a biblioteca padrão do Python (3.9 ou mais novo).
+# Entram nas próximas etapas:
+# pandas
+# scikit-learn

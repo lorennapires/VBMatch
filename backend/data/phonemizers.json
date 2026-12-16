@@ -1,0 +1,183 @@
+
+{
+  "fonte": "https://github.com/openutau/OpenUtau/wiki/Phonemizers",
+  "consultado_em": "2026-12-16",
+  "versao_da_fonte": "Catálogo do VBMatch revisado para os idiomas japonês, inglês e português brasileiro",
+  "aviso": "As informações de compatibilidade precisam ser validadas com aliases reais. Phonemizers externos cadastrados com verificado=false ainda precisam de testes práticos.",
+  "phonemizers": [
+    {
+      "id": "default",
+      "nome": "DEFAULT",
+      "idioma_banco": "qualquer",
+      "idioma_letra": "qualquer",
+      "estruturas": [
+        "livre"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Sem fonemização: o usuário digita os aliases do oto.ini diretamente nas notas."
+    },
+    {
+      "id": "en-arpa",
+      "nome": "EN ARPA",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "diphonic"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Usa o sistema ARPAsing; aceita palavras em inglês, dica fonética ou somente fonética."
+    },
+    {
+      "id": "en-arpa-plus",
+      "nome": "EN ARPA+",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "CVVC",
+        "diphonic"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita vários formatos de alias, como CV, C V, CCV, V V, V C e C C."
+    },
+    {
+      "id": "en-cv",
+      "nome": "EN C+V",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita formatos de alias como V, C, CC e V C, com ou sem espaço."
+    },
+    {
+      "id": "en-vccv",
+      "nome": "EN VCCV",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "VCCV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Baseado no método VCCV de Cz; requer aliases compatíveis com o sistema."
+    },
+    {
+      "id": "en-xsampa",
+      "nome": "EN X-SAMPA",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Para bancos de inglês codificados em X-SAMPA; aceita CV com espaço e VCV."
+    },
+    {
+      "id": "teto-english",
+      "nome": "Teto English Phonemizer",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Plugin externo listado no catálogo original. Estrutura de aliases não confirmada."
+    },
+    {
+      "id": "arpa-plus-syllable",
+      "nome": "Syllable-based ARPAsing Phonemizer (ARPA+)",
+      "idioma_banco": "en",
+      "idioma_letra": "en",
+      "estruturas": [],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Plugin externo listado no catálogo original. Estrutura de aliases não confirmada."
+    },
+    {
+      "id": "ja-presamp",
+      "nome": "JA Presamp",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Aceita bancos CV, VCV e CVVC; tenta VCV, depois CVVC e depois CV. Pode utilizar presamp.ini."
+    },
+    {
+      "id": "ja-cvvc",
+      "nome": "JA CVVC",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Recebe letras em hiragana, insere VC e converte vogais em VV."
+    },
+    {
+      "id": "ja-vcv",
+      "nome": "JA VCV",
+      "idioma_banco": "ja",
+      "idioma_letra": "ja",
+      "estruturas": [
+        "VCV",
+        "CV"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Converte CV em VCV e utiliza CV como alternativa quando necessário."
+    },
+    {
+      "id": "en-to-ja",
+      "nome": "EN to JA",
+      "idioma_banco": "ja",
+      "idioma_letra": "en",
+      "estruturas": [
+        "CV",
+        "VCV",
+        "CVVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Permite utilizar bancos japoneses para cantar em inglês."
+    },
+    {
+      "id": "pt-br-cvc",
+      "nome": "PT-BR CVC",
+      "idioma_banco": "pt-br",
+      "idioma_letra": "pt-br",
+      "estruturas": [
+        "CVC"
+      ],
+      "origem": "embutido",
+      "verificado": true,
+      "evidencia": "Utiliza a notação BRAPA, com dicionário G2P e suporte a VV e _V como elementos adicionais."
+    },
+    {
+      "id": "pt-br-vccx",
+      "nome": "PT-BR VCCX",
+      "idioma_banco": "pt-br",
+      "idioma_letra": "pt-br",
+      "estruturas": [
+        "VCCX"
+      ],
+      "origem": "plugin",
+      "verificado": false,
+      "evidencia": "Plugin PortugueseBrazilVCCXPlugin.dll distribuído com o voicebank VICTOR. Estrutura declarada VCCX; compatibilidade dos aliases ainda precisa ser validada."
+    }
+  ]
+}
